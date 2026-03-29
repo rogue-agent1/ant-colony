@@ -1,8 +1,6 @@
 # ant-colony
 
-Ant Colony Optimization for TSP.
-
-Zero dependencies. Python 3.8+.
+Ant Colony Optimization for TSP. Zero-dependency, single-file Python CLI.
 
 ## Usage
 
